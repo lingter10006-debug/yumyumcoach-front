@@ -1,0 +1,12 @@
+body{
+font-family:Arial;
+}
+
+.card{
+max-width:500px;
+margin:auto;
+}
+
+.navbar-brand{
+font-weight:bold;
+}
